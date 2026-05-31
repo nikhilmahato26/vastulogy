@@ -206,7 +206,7 @@ export const FAQS = [
   },
   {
     q: 'Is Vastu consultation available for offices and shops?',
-    a: 'Yes, for homes, offices, shops, factories, and plots — both physical visits (Dehradun area) and online consultations with floor plan analysis.',
+    a: 'Yes, for homes, offices, shops, factories, and plots — both physical visits and online consultations with floor plan analysis.',
   },
 ]
 
