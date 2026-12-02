@@ -1,5 +1,4 @@
 import useScrollReveal from '../../hooks/useScrollReveal'
-import { CONTACT } from '../../data'
 
 /* ─── Reveal wrapper ─────────────────────────────────────── */
 export function Reveal({ children, delay = 0, className = '' }) {
@@ -186,31 +185,15 @@ export function PricingCard({ plan }) {
           </div>
         ))}
       </div>
-      <div className="flex gap-3">
-        <a
-          href={paymentLink || '#contact'}
-          target={paymentLink ? '_blank' : undefined}
-          rel={paymentLink ? 'noreferrer' : undefined}
-          className="flex-1 text-center py-3 rounded-xl text-sm font-bold"
-          style={{ background: 'linear-gradient(135deg, #D4AF37, #b8960f)', color: '#0F172A', textDecoration: 'none' }}
-        >
-          Book Now
-        </a>
-        <a
-          href={`https://wa.me/91${CONTACT.phoneRaw}?text=${CONTACT.whatsappMsg}`}
-          target="_blank"
-          rel="noreferrer"
-          className="flex-1 text-center py-3 rounded-xl text-sm font-semibold"
-          style={{
-            background: popular ? 'rgba(255,255,255,0.08)' : 'rgba(15,23,42,0.05)',
-            border: '1px solid #D4AF37',
-            color: popular ? '#fff' : '#0F172A',
-            textDecoration: 'none',
-          }}
-        >
-          Pay Now
-        </a>
-      </div>
+      <a
+        href={paymentLink || '#contact'}
+        target={paymentLink ? '_blank' : undefined}
+        rel={paymentLink ? 'noopener noreferrer' : undefined}
+        className="block w-full text-center py-3 rounded-xl text-sm font-bold"
+        style={{ background: 'linear-gradient(135deg, #D4AF37, #b8960f)', color: '#0F172A', textDecoration: 'none' }}
+      >
+        Pay Now
+      </a>
     </div>
   )
 }
